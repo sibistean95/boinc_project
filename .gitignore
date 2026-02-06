@@ -1,0 +1,8 @@
+# Executables
+*_app
+*.o
+
+# Output files
+**/out*
+**/output.txt
+**/archive/
